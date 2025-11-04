@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">ep_gerardoOlmos_4.11_Unidad3</string>
+
+    <string name="acelerometro">ACELERÓMETRO</string>
+    <string name="giroscopio">GIROSCOPIO</string>
+
+    <!-- Coordenadas y Ejes -->
+    <string name="coordenadas">COORDENADAS</string>
+    <string name="eje_x">Eje X:</string>
+    <string name="eje_y">Eje Y:</string>
+    <string name="eje_z">Eje Z:</string>
+    <string name="activo">ACTIVO</string>
+    <string name="precision_alta">Precisión: Alta</string>
+    <string name="api_key">AIzaSyDiHCfCjzf-C8A8ZaYPknAQEoJ_WYTxhhk</string>
+    <string name="precision_media">Precisión: Media</string>
+
+</resources>
